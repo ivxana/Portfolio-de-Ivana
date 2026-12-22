@@ -83,7 +83,7 @@
     overflow: visible;
     padding-bottom: 0;
   }
-  .right-now-card-img, .featured-card-img, .tinker-cover { aspect-ratio: 16/9; }
+  .right-now-card-img, .featured-card-img { aspect-ratio: 16/9; }
   .stfx-card { padding: 24px 20px; }
   .impact-org-card { padding: 22px 20px; }
   .right-now-section .section-header-row,
