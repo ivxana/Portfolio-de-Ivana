@@ -61,13 +61,13 @@ document.querySelectorAll('.belief-item').forEach(item => {
 });
 
 // ---- ACTIVE NAV LINK (scroll spy) ----
-const sections = document.querySelectorAll('section[id], footer[id]');
+const sections = document.querySelectorAll('section[id], #tinkering, footer[id]');
 const navLinks = document.querySelectorAll('.sidenav-links a');
 
 function setActiveNav() {
   let current = '';
   sections.forEach(section => {
-    const top = section.offsetTop - 100;
+    const top = section.getBoundingClientRect().top + window.scrollY - 100;
     if (window.scrollY >= top) current = section.getAttribute('id');
   });
 

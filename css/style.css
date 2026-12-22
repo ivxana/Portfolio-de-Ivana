@@ -91,6 +91,13 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
   text-align: center;
 }
 
+/* Keep all eight links visible on short screens */
+@media (max-height: 760px) {
+  .sidenav { padding: 24px 0; }
+  .sidenav-links { gap: 14px; }
+  .sidenav-links li { gap: 2px; }
+}
+
 .sidenav-links a:hover { color: var(--white); }
 
 /* ============================================================
@@ -2235,10 +2242,11 @@ section[id] { scroll-margin-top: 60px; }
 }
 .tinkering-header .secondary-projects-sub { font-size: 13px; color: rgba(28,2,82,0.65); }
 .solid-cover { display: flex; align-items: center; justify-content: center; padding: 20px; }
-.solid-cover-title { font-family: var(--font-body); font-size: clamp(32px, 3.6vw, 52px); font-weight: 700; line-height: 1; letter-spacing: -0.01em; }
-.solid-cover-unspun { background: #0a2fa0; color: #fff; }
-.solid-cover-bioverify { background: #7cc49a; color: #000; }
-.solid-cover-recircle { background: #1f5740; color: #fff; }
+.solid-cover-title { font-family: var(--font-display); font-size: clamp(28px, 2.7vw, 38px); font-weight: 700; line-height: 1.1; color: #000; }
+.solid-cover-unspun { background: #cfdcf8; }
+.solid-cover-bioverify { background: #cdeedd; }
+.solid-cover-recircle { background: #dfe9c8; }
+#tinkering { scroll-margin-top: 90px; }
 
 /* In Service causes */
 .cause-title {
@@ -2349,7 +2357,7 @@ a.writing-read-link::after { content: ''; position: absolute; inset: 0; }
 
   /* ---- Topbar ---- */
   .topbar { padding: 14px 20px; }
-  .logo-sig { height: 40px; margin: 2px 0; }
+  .logo-sig { height: clamp(30px, 9.6vw, 40px); margin: 2px 0; }
   .hamburger-btn { display: flex; }
   .topbar .connect-link { display: none; }
 
