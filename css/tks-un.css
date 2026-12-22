@@ -36,7 +36,7 @@
 .tks-un-callout {
   font-family: 'Playfair Display', serif;
   font-size: 17px;
-  font-style: italic;
+  font-style: normal;
   color: var(--purple);
   padding: 16px 20px;
   border-left: 3px solid var(--purple);

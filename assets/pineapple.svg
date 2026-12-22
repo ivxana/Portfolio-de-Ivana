@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 140">
+  <defs><clipPath id="b"><ellipse cx="40" cy="94" rx="29" ry="39"/></clipPath></defs>
+  <g fill="#4f8a4c" stroke="#1c0252" stroke-width="2" stroke-linejoin="round">
+    <path d="M38 60C24 54 12 42 9 27c14 3 25 14 30 30z"/>
+    <path d="M42 60c14-6 26-18 29-33-14 3-25 14-30 30z"/>
+    <path d="M38 60C26 46 20 28 24 10c12 10 18 28 17 48z" fill="#66a35f"/>
+    <path d="M42 60c12-14 18-32 14-50-12 10-18 28-17 48z" fill="#66a35f"/>
+    <path d="M40 62C31 44 31 20 40 3c9 17 9 41 0 59z" fill="#83bb74"/>
+  </g>
+  <ellipse cx="40" cy="94" rx="29" ry="39" fill="#f8bd34"/>
+  <g clip-path="url(#b)" stroke="#c98411" stroke-width="2" fill="none">
+    <path d="M-20 80l80 80M-4 64l80 80M12 48l80 80M28 32l80 80M-36 96l80 80M100 80l-80 80M84 64l-80 80M68 48l-80 80M52 32l-80 80M116 96l-80 80"/>
+  </g>
+  <ellipse cx="40" cy="94" rx="29" ry="39" fill="none" stroke="#1c0252" stroke-width="2.500"/>
+</svg>

@@ -321,7 +321,7 @@
   line-height: 1.6;
   color: rgba(28,2,82,0.4);
   margin-top: 12px;
-  font-style: italic;
+  font-style: normal;
 }
 
 .fl-deck-viewer:fullscreen .fl-deck-stage,

@@ -1,0 +1,177 @@
+/* ============================================================
+   MOBILE & TABLET — loaded last on every page
+   ============================================================ */
+
+/* Keep "A Bit About Me" and "What Drives Me" visible below desktop width */
+@media (max-width: 1300px) {
+  .hero { grid-template-columns: 1fr 320px; }
+  .hero-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    grid-column: 1 / -1;
+    border-left: none;
+    border-top: 1px solid var(--gray-light);
+    padding: 40px 32px;
+  }
+  .drive-item strong { font-size: 14px; }
+  .drive-item p { font-size: 13px; }
+}
+
+/* Three-column hero on smaller laptops: keep the title clear of the photo */
+@media (min-width: 1301px) and (max-width: 1440px) {
+  .hero-title { font-size: 76px; }
+}
+
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  section[id] { scroll-margin-top: 40px; }
+
+  /* ---- Header: back link gets its own row on inner pages ---- */
+  .topbar { flex-wrap: wrap; padding: 10px 20px; }
+  .hamburger-btn { width: 44px; height: 44px; align-items: center; margin-right: -11px; }
+  .topbar:has(> a > .logo-name) .connect-link {
+    display: block;
+    order: 3;
+    flex-basis: 100%;
+    border-bottom: none;
+    padding: 8px 0 4px;
+    font-size: 12px;
+  }
+
+  /* ---- Menu ---- */
+  .mobile-nav-overlay { overflow-y: auto; padding: 72px 32px 32px; justify-content: flex-start; }
+  .mobile-nav-links { gap: 4px; margin: auto 0; }
+  .mobile-nav-link { padding: 8px 0; font-size: clamp(23px, 7.4vw, 28px); }
+  .mobile-nav-num { font-size: 12px; color: rgba(255,255,255,0.6); }
+  .mobile-nav-close { width: 44px; height: 44px; top: 12px; right: 12px; }
+  .mobile-nav-email {
+    margin-top: 20px;
+    padding: 14px 0;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--white);
+  }
+
+  /* ---- Hero ---- */
+  .hero-intro { font-size: 16px; }
+  .explore-btn { font-size: 13px; }
+  .arrow-circle { width: 44px; height: 44px; }
+  .hero-right { grid-template-columns: 1fr; gap: 36px; padding: 36px 20px 40px; }
+  .about-text { font-size: 18px; }
+  .text-link { display: inline-block; font-size: 13px; padding: 8px 0 4px; }
+  .drive-item strong { font-size: 15px; }
+  .drive-item p { font-size: 14px; }
+  .about-quote-cta { font-size: 13px; padding: 14px 24px; }
+  .about-bio p { font-size: 16px; line-height: 1.7; }
+  .lang-level { display: block; font-size: 12px; color: rgba(28,2,82,0.65); }
+
+  /* ---- Cards stack, so nothing hides off the side of the screen ---- */
+  .right-now-grid,
+  .featured-grid,
+  .secondary-grid,
+  .stfx-grid,
+  .impact-org-grid,
+  .impact-org-grid-featured,
+  .writing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 16px;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+  .right-now-card-img, .featured-card-img, .tinker-cover { aspect-ratio: 16/9; }
+  .stfx-card { padding: 24px 20px; }
+  .impact-org-card { padding: 22px 20px; }
+  .right-now-section .section-header-row,
+  .stfx-section .section-header-row,
+  .impact-section .section-header-row,
+  .tks-callout-section .section-header-row { margin-bottom: 28px; }
+  .tks-callout-tag { flex-wrap: wrap; line-height: 1.5; }
+
+  /* ---- Readable text ---- */
+  .right-now-card-desc, .featured-card-desc, .secondary-card-desc,
+  .stfx-card p:not(.stfx-role), .impact-org-desc, .tks-callout-desc,
+  .writing-card-desc, .tks-project-card p { font-size: 15px; line-height: 1.6; color: rgba(28,2,82,0.75); }
+  .impact-org-name { font-size: 17px; }
+  .writing-card-title { font-size: 19px; }
+  .section-label, .section-label-vertical, .writing-page-hero .section-label, .right-now-section .section-label,
+  .svc-ext-link, .fl-award-icon, .fl-deck-caption,
+  .right-now-card-role, .stfx-role, .impact-org-role, .tks-callout-tag,
+  .writing-tag, .writing-num, .featured-card-num, .status-tag,
+  .platform-badge, .platform-page-badge, .platform-article-date,
+  .article-corner-badge, .article-date,
+  .project-page-tag, .project-page-num, .detail-label, .collab-label, .collab-card-role,
+  .tl-label, .tl-block-title, .tl-feature-num, .tl-focus-num, .tl-rec-desc, .tl-rec-role,
+  .tks-label, .tks-project-tag, .tks-project-num, .tks-project-index, .tks-lessons-label, .tks-stat-label,
+  .tks-un-label, .tks-un-col-title, .tks-un-signal-label, .tks-un-stat-desc, .tier-label, .deck-viewer-title,
+  .bv-label, .bv-goal-icon, .bv-focus-num, .bv-deck-viewer-title,
+  .fl-label, .fl-list-title, .fl-focus-num, .fl-award-badge, .fl-deck-viewer-title,
+  .rc-label, .rc-step-num, .rc-focus-num, .rc-deck-viewer-title,
+  .us-label, .us-block-title,
+  .svc-org-meta, .svc-stat-label { font-size: 12px; }
+  .right-now-card-view, .featured-card-view, .secondary-card-view,
+  .impact-org-view, .beyond-view, .tks-callout-view, .tks-project-view,
+  .writing-read-link, .article-read-link, .platform-follow-link { font-size: 12px; opacity: 0.8; }
+  .tl-label, .tks-label, .tks-un-label, .bv-label, .fl-label, .rc-label, .us-label,
+  .detail-label, .collab-label, .platform-article-date,
+  .right-now-section .section-label { opacity: 0.7; }
+  .right-now-card-role, .stfx-role, .impact-org-role, .tks-callout-tag { color: rgba(28,2,82,0.65); }
+  .tl-text, .tks-text, .tks-un-text, .bv-text, .fl-text, .rc-text, .us-text { font-size: 16px; line-height: 1.7; }
+  .tl-role-list li, .tks-un-role-list li, .tl-list li { font-size: 15px; }
+
+  /* ---- Inner pages ---- */
+  .project-page-content, .project-page-content.fl-page-content { grid-template-columns: minmax(0, 1fr); }
+  .project-page-details, .project-page-details > * { min-width: 0; max-width: 100%; }
+  .tks-project-header { flex-wrap: wrap; }
+  .tks-project-tag { flex-shrink: 1; }
+  .svc-org-header { align-items: flex-start; }
+  .svc-org-name, .svc-org-meta { overflow-wrap: anywhere; }
+
+  /* ---- Touch targets ---- */
+  .writing-latest-link { display: inline-block; padding: 6px 0; }
+  .writing-read-link, .platform-follow-link { display: inline-block; padding: 10px 0; }
+  .footer-contacts { gap: 4px 28px; }
+  .footer-contact-link { font-size: 13px; padding: 14px 0; color: rgba(255,255,255,0.8); }
+  .deck-action-btn, .deck-nav-btn { width: 44px; height: 44px; }
+}
+
+/* Portrait tablets and large phones: photo sits beside the title so it isn't cropped */
+@media (min-width: 600px) and (max-width: 768px) {
+  .hero { grid-template-columns: 1fr 280px; }
+  .hero-photo { height: auto; min-height: 420px; }
+  .hero-title { font-size: 54px; }
+  .hero-right { grid-template-columns: 1fr 1fr; }
+}
+
+/* ============================================================
+   HERO PHOTO — the whole portrait, anchored to the bottom of its column.
+   The column is only as tall as the photo plus room for the handwritten note.
+   ============================================================ */
+@media (min-width: 600px) {
+  .hero { min-height: 0; grid-template-columns: 1fr var(--photo-w); }
+  .hero-left { justify-content: center; }
+  .hero-photo { display: block; height: auto; min-height: calc(var(--photo-w) * 1.333 + 84px); }
+  .photo-brush { display: block; }
+  .photo-frame { position: absolute; inset: auto 0 0 0; width: 100%; height: auto; display: block; }
+  .photo-frame img { width: 100%; height: auto; max-height: none; aspect-ratio: 640 / 853; object-fit: cover; }
+  .handwritten-note { top: 32px; left: 20px; font-size: 20px; line-height: 1.25; }
+}
+@media (min-width: 600px) and (max-width: 768px) { .hero { --photo-w: 300px; } }
+@media (min-width: 769px) and (max-width: 1024px) { .hero { --photo-w: 340px; } }
+@media (min-width: 1025px) and (max-width: 1300px) { .hero { --photo-w: 420px; } }
+@media (min-width: 1301px) {
+  .hero { --photo-w: 380px; grid-template-columns: 1fr var(--photo-w) 280px; }
+}
+@media (min-width: 1301px) and (max-width: 1440px) { .hero-title { font-size: 70px; } }
+@media (min-width: 1441px) {
+  .hero { --photo-w: 440px; grid-template-columns: 1fr var(--photo-w) 300px; }
+}
+@media (max-width: 599px) {
+  .hero-photo { height: 460px; }
+  .photo-frame img { height: 84%; }
+  .handwritten-note { top: 14px; left: 20px; font-size: 19px; line-height: 1.25; }
+}

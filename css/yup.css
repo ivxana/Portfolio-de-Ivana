@@ -1,0 +1,93 @@
+/* ============================================================
+   YUP PAGE
+   ============================================================ */
+.yup-built-title {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4.5vw, 46px);
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--purple);
+  margin-bottom: 32px;
+}
+
+.yup-stories { display: flex; flex-direction: column; gap: 28px; }
+
+.yup-story {
+  background: var(--white);
+  border-top: 4px solid var(--purple);
+  border-radius: 4px 4px 12px 12px;
+  padding: 36px 40px 40px;
+}
+.yup-story-head {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--gray-light);
+}
+.yup-story-num {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3.4vw, 36px);
+  font-style: normal;
+  line-height: 1;
+  color: rgba(28,2,82,0.4);
+}
+.yup-story-title {
+  font-family: var(--font-display);
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--purple);
+}
+.yup-story .tl-role-list { margin: 4px 0 20px; }
+.yup-story > p:last-child { margin-bottom: 0; }
+
+.yup-quote {
+  background: var(--purple);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 36px 32px;
+  margin-top: 28px;
+  font-family: var(--font-display);
+  font-size: clamp(21px, 2.8vw, 29px);
+  font-style: normal;
+  line-height: 1.4;
+}
+
+.yup-impact {
+  background: var(--purple);
+  color: var(--white);
+  border-radius: 12px;
+  padding: 40px;
+}
+.yup-impact-title {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+.yup-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 32px 24px;
+}
+.yup-impact-stat { grid-column: span 2; display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; }
+.yup-impact-stat:nth-child(n+4) { grid-column: span 3; }
+.yup-impact-stat dd {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 900;
+  line-height: 1;
+}
+.yup-impact-stat dt { font-size: 13px; line-height: 1.4; color: rgba(255,255,255,0.78); }
+
+@media (max-width: 768px) {
+  .yup-story { padding: 26px 20px 28px; }
+  .yup-story-head { gap: 12px; padding-bottom: 16px; margin-bottom: 20px; }
+  .yup-quote { padding: 26px 22px; }
+  .yup-impact { padding: 30px 22px; }
+  .yup-impact-grid { grid-template-columns: 1fr 1fr; gap: 26px 18px; }
+  .yup-impact-stat, .yup-impact-stat:nth-child(n+4) { grid-column: auto; }
+  .yup-impact-stat:last-child { grid-column: 1 / -1; }
+}

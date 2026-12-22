@@ -19,7 +19,9 @@
   --font-body: 'DM Sans', sans-serif;
   --font-hand: 'Caveat', cursive;
 
-  --sidenav-w: 80px;
+  --pineapple: #ffe14e;
+
+  --sidenav-w: 112px;
 }
 
 /* ---- RESET ---- */
@@ -71,16 +73,18 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
 }
 
 .nav-num {
-  font-size: 9px;
+  font-size: 11px;
   color: var(--cream);
   font-family: var(--font-body);
   font-weight: 400;
 }
 
 .sidenav-links a {
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  max-width: 96px;
   color: var(--cream);
   transition: color 0.2s;
   text-align: center;
@@ -110,11 +114,13 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
   z-index: 90;
 }
 
-.logo-sig {
-  height: 60px;
-  width: auto;
+.logo-name {
+  font-family: 'Allison', cursive;
+  font-size: 46px;
+  line-height: 60px;
+  color: var(--purple);
+  white-space: nowrap;
   display: block;
-  mix-blend-mode: multiply;
 }
 
 .connect-link {
@@ -158,7 +164,7 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
 }
 
 .line-plain { color: var(--black); font-style: normal; }
-.line-italic { font-style: italic; color: var(--black); }
+.line-italic { font-style: normal; color: var(--black); }
 .line-purple { color: var(--purple); }
 
 .handwritten-note {
@@ -281,7 +287,7 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
   margin-bottom: 16px;
 }
 
-.purple-italic { color: var(--purple); font-style: italic; font-family: var(--font-display); }
+.purple-italic { color: var(--purple); font-style: normal; font-family: var(--font-display); }
 
 .text-link {
   font-size: 11px;
@@ -1130,7 +1136,7 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
 .beyond-personal-text {
   font-family: 'Playfair Display', serif;
   font-size: clamp(18px, 2vw, 24px);
-  font-style: italic;
+  font-style: normal;
   line-height: 1.6;
   color: var(--purple);
   opacity: 0.6;
@@ -1162,7 +1168,7 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
 }
 .stfx-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 28px;
 }
 .stfx-card {
@@ -1176,18 +1182,6 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
 }
 a.stfx-card:hover { opacity: 0.8; }
 .stfx-card-no-link { cursor: default; }
-.stfx-badge {
-  display: inline-block;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--purple);
-  background: rgba(28,2,82,0.07);
-  padding: 4px 10px;
-  border-radius: 20px;
-  margin-bottom: 16px;
-}
 .stfx-card h3 {
   font-family: 'Playfair Display', serif;
   font-size: 19px;
@@ -1258,7 +1252,9 @@ a.stfx-card:hover { opacity: 0.8; }
   color: rgba(28,2,82,0.45);
   margin-bottom: 10px;
 }
-.tks-callout-completed {
+.status-tag {
+  display: inline-block;
+  align-self: flex-start;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -1319,7 +1315,7 @@ a.stfx-card:hover { opacity: 0.8; }
 .impact-intro {
   font-family: 'Playfair Display', serif;
   font-size: clamp(15px, 1.4vw, 18px);
-  font-style: italic;
+  font-style: normal;
   color: rgba(28,2,82,0.55);
   margin-bottom: 40px;
   line-height: 1.6;
@@ -1516,7 +1512,7 @@ a.stfx-card:hover { opacity: 0.8; }
 }
 
 .underline-em {
-  font-style: italic;
+  font-style: normal;
   text-decoration: underline;
   text-decoration-color: var(--yellow-accent);
   text-underline-offset: 4px;
@@ -1947,7 +1943,7 @@ a.stfx-card:hover { opacity: 0.8; }
   font-family: var(--font-display);
   font-size: clamp(18px, 2.5vw, 28px);
   color: var(--white);
-  font-style: italic;
+  font-style: normal;
   line-height: 1.5;
   max-width: 800px;
 }
@@ -2205,6 +2201,101 @@ a.stfx-card:hover { opacity: 0.8; }
 }
 
 /* ============================================================
+   SHARED SECTION PIECES
+   ============================================================ */
+section[id] { scroll-margin-top: 60px; }
+
+.section-sub {
+  font-family: var(--font-display);
+  font-size: clamp(15px, 1.4vw, 18px);
+  font-style: normal;
+  color: rgba(28,2,82,0.65);
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.stfx-card > .status-tag,
+.impact-org-card > .status-tag { margin-bottom: 16px; }
+
+.right-now-card-img-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+}
+.right-now-card-img-logo img { width: 100px; height: 100px; object-fit: contain; }
+
+/* Tinkering */
+.tinkering-header { margin-bottom: 24px; }
+.tinkering-title {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.tinkering-header .secondary-projects-sub { font-size: 13px; color: rgba(28,2,82,0.65); }
+.tinker-cover {
+  position: relative;
+  aspect-ratio: 3/2;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 18px 20px;
+}
+.tinker-cover svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.45; }
+.tinker-cover-title {
+  position: relative;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.tinker-unspun { background: var(--purple); color: var(--cream); }
+.tinker-bioverify { background: #ddd5ee; color: var(--purple); }
+.tinker-recircle { background: var(--cream-dark); color: var(--purple); }
+
+/* In Service causes */
+.cause-title {
+  font-family: var(--font-display);
+  font-size: clamp(19px, 2vw, 24px);
+  font-weight: 700;
+  color: var(--purple);
+  margin: 40px 0 18px;
+}
+.section-header-row + .cause-title { margin-top: 0; }
+
+/* In Community */
+.tks-callout-section .section-header-row { margin-bottom: 40px; }
+.tks-callout-section .section-title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 44px);
+  color: var(--purple);
+}
+.community-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; }
+.community-list .tks-callout { flex-direction: column; align-items: flex-start; gap: 20px; padding: 32px; }
+
+/* Decorative pineapples, used on the Pineapple page */
+.pine-cluster { position: absolute; top: 20px; right: 28px; display: flex; align-items: flex-end; pointer-events: none; }
+.pine-cluster img { width: 42px; height: auto; transform-origin: 50% 100%; }
+.pine-cluster img:nth-child(1) { width: 32px; transform: rotate(-14deg); margin-right: -4px; }
+.pine-cluster img:nth-child(3) { width: 34px; transform: rotate(14deg); margin-left: -4px; }
+
+/* Writing cards: the "all writing" link covers the card, the article link sits above it */
+.writing-card { position: relative; }
+.writing-card-body { flex: 1; }
+a.writing-read-link::after { content: ''; position: absolute; inset: 0; }
+.writing-latest-link {
+  position: relative;
+  z-index: 1;
+  font-weight: 500;
+  color: var(--purple);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.writing-latest-link:hover { text-decoration-thickness: 2px; }
+
+/* ============================================================
    RESPONSIVE
    ============================================================ */
 
@@ -2273,7 +2364,7 @@ a.stfx-card:hover { opacity: 0.8; }
 
   /* ---- Topbar ---- */
   .topbar { padding: 14px 20px; }
-  .logo-sig { height: 44px; }
+  .logo-name { font-size: 36px; line-height: 44px; }
   .hamburger-btn { display: flex; }
   .topbar .connect-link { display: none; }
 
@@ -2312,7 +2403,9 @@ a.stfx-card:hover { opacity: 0.8; }
   }
   .secondary-grid::-webkit-scrollbar { display: none; }
   .secondary-card { flex: 0 0 75vw; scroll-snap-align: start; }
-  .secondary-projects-header { flex-direction: column; gap: 4px; }
+  .tinkering-header { margin-bottom: 20px; }
+  .mobile-nav-links { gap: 24px; }
+  .mobile-nav-link { font-size: 28px; }
 
   /* ---- Right now section → carousel ---- */
   .right-now-section { padding: 48px 20px; }
@@ -2362,7 +2455,6 @@ a.stfx-card:hover { opacity: 0.8; }
   .impact-org-grid-more::-webkit-scrollbar { display: none; }
   .impact-org-grid-featured .impact-org-card { flex: 0 0 280px; scroll-snap-align: start; }
   .impact-org-grid-more .impact-org-card-sm { flex: 0 0 240px; scroll-snap-align: start; }
-  .impact-more-header { margin: 24px 0 16px; padding-top: 16px; }
 
   /* ---- Writing section → carousel ---- */
   .writing-section { padding: 48px 20px; }
@@ -2431,3 +2523,9 @@ a.stfx-card:hover { opacity: 0.8; }
   .exp-item { grid-template-columns: 1fr; gap: 4px; padding: 24px 0; }
   .exp-date { padding-top: 0; }
 }
+
+.footer-cta a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.mobile-nav-email { display: block; }
+
+/* No italics anywhere on the site, including browser defaults */
+em, i, cite, address, dfn, var { font-style: normal; }

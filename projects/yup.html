@@ -7,10 +7,11 @@
   <title>YUP - Ivana Okpakovwodo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/style.css" />
-  <link rel="stylesheet" href="../css/project.css" />
-  <link rel="stylesheet" href="../css/tallied.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;600&family=Allison&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=8" />
+  <link rel="stylesheet" href="../css/project.css?v=10" />
+  <link rel="stylesheet" href="../css/tallied.css?v=10" />
+  <link rel="stylesheet" href="../css/yup.css?v=10" />
   <style>
     .svc-org-header { display: flex; align-items: center; gap: 20px; margin-bottom: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--gray-light); }
     .svc-org-logo { width: 56px; height: 56px; border-radius: 10px; object-fit: contain; background: #fff; border: 1px solid rgba(28,2,82,0.08); padding: 4px; flex-shrink: 0; }
@@ -25,24 +26,27 @@
     .svc-sponsor-card img { max-width: 100%; max-height: 100%; object-fit: contain; }
     @media (max-width: 600px) { .svc-sponsor-grid { grid-template-columns: repeat(2, 1fr); } }
   </style>
+  <link rel="stylesheet" href="../css/mobile.css?v=9" />
 </head>
 <body>
 
   <nav class="sidenav">
     <ul class="sidenav-links">
       <li><span class="nav-num">01</span><a href="../index.html#about">ABOUT</a></li>
-      <li><span class="nav-num">02</span><a href="../index.html#right-now">RIGHT NOW</a></li>
-      <li><span class="nav-num">03</span><a href="../index.html#work">WORK</a></li>
-      <li><span class="nav-num">04</span><a href="../index.html#writing">WRITING</a></li>
-      <li><span class="nav-num">05</span><a href="../index.html#notes">NOTES</a></li>
+      <li><span class="nav-num">02</span><a href="../index.html#season">IN THIS SEASON</a></li>
+      <li><span class="nav-num">03</span><a href="../index.html#work">SELECTED WORK</a></li>
+      <li><span class="nav-num">04</span><a href="../index.html#service">IN SERVICE</a></li>
+      <li><span class="nav-num">05</span><a href="../index.html#stfx">AT STFX</a></li>
+      <li><span class="nav-num">06</span><a href="../index.html#community">IN COMMUNITY</a></li>
+      <li><span class="nav-num">07</span><a href="../index.html#writing">WRITING</a></li>
     </ul>
   </nav>
 
   <main class="main-content">
 
     <header class="topbar">
-      <a href="../index.html"><img src="../assets/signature.png" alt="Ivana" class="logo-sig" /></a>
-      <a href="../index.html#right-now" class="connect-link">&#x2190;&#xFE0E; BACK TO RIGHT NOW</a>
+      <a href="../index.html"><span class="logo-name">Ivana Okpakovwodo</span></a>
+      <a href="../index.html#season" class="connect-link">&#x2190;&#xFE0E; IN THIS SEASON</a>
       <button class="hamburger-btn" id="hamburger-btn" aria-label="Menu"><span></span><span></span><span></span></button>
     </header>
 
@@ -50,7 +54,7 @@
       <div class="project-page-body">
 
         <div class="svc-org-header">
-          <img src="../assets/YUP-logo.png" class="svc-org-logo" alt="YUP" />
+          <img src="../assets/YUP-logo.webp" class="svc-org-logo" alt="YUP" />
           <div>
             <h1 class="svc-org-name">YUP &mdash; Youth United Project</h1>
             <p class="svc-org-meta">Expansions Officer</p>
@@ -61,27 +65,56 @@
 
         <div class="tl-section">
           <p class="tl-label">Overview</p>
-          <h2 class="tl-heading">Bringing free tutoring to newcomer families across the GTA.</h2>
-          <p class="tl-text">YUP is a nonprofit providing free virtual tutoring to 500+ students across Canada.</p>
+          <h2 class="tl-heading">Bringing free tutoring to the newcomer families YUP was missing.</h2>
+          <p class="tl-text">YUP is a nonprofit providing free virtual tutoring to 500+ students across Canada. I joined as the first Expansions Officer with a simple mandate: grow sponsorships and enrollment. 6 months in, I&rsquo;ve helped build four things that outlast my role.</p>
         </div>
 
         <div class="project-page-divider"></div>
 
         <div class="tl-section">
-          <p class="tl-label">What I Do</p>
-          <ul class="tl-role-list">
-            <li>Lead enrollment growth toward 1,000+ students, focused on newcomer and immigrant families</li>
-            <li>Extend YUP&rsquo;s outreach beyond its existing Chinese communities</li>
-            <li>Build the sponsorship pipeline funding YUP&rsquo;s Volunteer of the Month program</li>
-            <li>Track enrollment sources and sponsorship metrics to guide outreach</li>
-          </ul>
+          <h2 class="yup-built-title">What I&rsquo;ve Built</h2>
+          <div class="yup-stories">
+            <section class="yup-story">
+              <div class="yup-story-head"><span class="yup-story-num" aria-hidden="true">01</span><h3 class="yup-story-title">Volunteer of the Month Sponsorships</h3></div>
+              <p class="tl-text">I cold-emailed local businesses to sponsor monthly prizes for YUP&rsquo;s Volunteer of the Month program, the main way we keep unpaid high-school tutors motivated through the year.</p>
+              <ul class="tl-role-list">
+                <li>8 sponsors secured in 11 days. The previous year, the org secured 6 total.</li>
+                <li>Locked a full year of prizes before August, when leadership asked me to stop because we were oversubscribed.</li>
+                <li>First yes came within an hour of my first-ever outreach email.</li>
+                <li>Owner of Envision Robotics invented a better offer than I&rsquo;d asked for: two custom $100 3D-printing certificates.</li>
+              </ul>
+              <p class="tl-text">What made it work was personalization, not luck. Tight targeting toward teen-appealing businesses with easy giftable perks, benefit-first subject lines, and a specific opening line about the business.</p>
+            </section>
+            <section class="yup-story">
+              <div class="yup-story-head"><span class="yup-story-num" aria-hidden="true">02</span><h3 class="yup-story-title">Accessibility</h3></div>
+              <p class="tl-text">While building outreach to immigrant and low-income families, I found a $25 registration fee buried at the bottom of YUP&rsquo;s signup form, a direct contradiction of our &ldquo;completely free&rdquo; mission, and a barrier to the exact families I was working to bring in.</p>
+              <p class="tl-text">I brought it to leadership in writing, framed around the org&rsquo;s own goals: the fee worked against our student-growth target and eroded the value proposition the outreach strategy depended on.</p>
+              <p class="tl-text">Together, we built a hardship waiver, where immigrant families can now access a fee rebate if they can&rsquo;t afford the cost.</p>
+              <blockquote class="yup-quote">&ldquo;Being new to an organization doesn&rsquo;t inherently make me powerless. It just means that my power is built, not granted.&rdquo;</blockquote>
+            </section>
+            <section class="yup-story">
+              <div class="yup-story-head"><span class="yup-story-num" aria-hidden="true">03</span><h3 class="yup-story-title">Pack It Forward Book Drive</h3></div>
+              <p class="tl-text">Pack It Forward started as a back-to-school supply drive.</p>
+              <ul class="tl-role-list">
+                <li>200+ children&rsquo;s books collected through fall 2026</li>
+                <li>Distributed to 5 organizations serving newcomer, vulnerable, and diverse-learner families: HIPPY Halton, Compassion Society of Halton, Newcomer Centre of Peel, BCG Hamilton-Halton, and Scott Mission</li>
+              </ul>
+              <p class="tl-text">More organizations said yes than I had books for, which prompted me to take it further. I initiated a renewable supply channel with Milton Public Library. Through my existing relationship as a Teen Advisor, I connected with the Children&rsquo;s and Youth Collections Librarian to redirect weeded children&rsquo;s and toddler books into YUP&rsquo;s drives. Libraries continuously rotate stock, so the surplus is renewable.</p>
+              <p class="tl-text">The one-time drives become a self-sustaining pipeline.</p>
+            </section>
+            <section class="yup-story">
+              <div class="yup-story-head"><span class="yup-story-num" aria-hidden="true">04</span><h3 class="yup-story-title">Enrollment Growth</h3></div>
+              <p class="tl-text">I built a student-growth strategy targeting newcomer, immigrant, and low-income families, organized around self-sustaining channels instead of one-off pushes. The focus: settlement agencies, cultural associations, community directories, and referral loops.</p>
+              <p class="tl-text">I also pushed to add &ldquo;how did you hear about us?&rdquo; to the signup form, so growth could finally be measured by channel, closing a feedback loop the org was missing.</p>
+            </section>
+          </div>
         </div>
 
         <div class="project-page-divider"></div>
 
         <div class="tl-section">
           <p class="tl-label">Why It Matters to Me</p>
-          <p class="tl-text">Educational equity is one of the things I care about most. Free tutoring for the kids who need it is the kind of direct impact that changes trajectories.</p>
+          <p class="tl-text">Educational access is one of the things I care about most. Free tutoring for the kids who need it is the kind of direct impact that changes trajectories.</p>
           <p class="tl-text">The organization is already strong within Chinese-Canadian communities through its Mandarin-language channels. I want to extend that same access to the other immigrant communities across Halton and the GTA who aren&rsquo;t currently being reached. Access shouldn&rsquo;t stop at a language boundary. My job is to make sure it doesn&rsquo;t.</p>
         </div>
 
@@ -91,39 +124,28 @@
           <p class="tl-label">Sponsors</p>
           <p class="tl-text">Businesses I&rsquo;ve secured to fund YUP&rsquo;s Volunteer of the Month program.</p>
           <div class="svc-sponsor-grid">
-            <div class="svc-sponsor-card"><img src="../assets/envision-robotics.png" alt="Envision Robotics" /></div>
-            <div class="svc-sponsor-card"><img src="../assets/arcadia-earth.png" alt="Arcadia Earth" /></div>
-            <div class="svc-sponsor-card"><img src="../assets/level-up.webp" alt="Level Up VR Toronto" /></div>
-            <div class="svc-sponsor-card"><img src="../assets/juju-cafe.jpg" alt="Juju Cafe &amp; Board Games" /></div>
-            <div class="svc-sponsor-card"><img src="../assets/hopeless-romantic-bookshop.webp" alt="Hopeless Romantic Books" /></div>
-            <div class="svc-sponsor-card"><img src="../assets/laser-combat.png" alt="Laser Combat" /></div>
-            <div class="svc-sponsor-card"><img src="../assets/Den-Three-Sixty-Arcade.png" alt="Den Three Sixty Arcade" /></div>
-            <div class="svc-sponsor-card"><img src="../assets/Archer’s-Arena.jpg" alt="Archer&rsquo;s Arena" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/envision-robotics.png" alt="Envision Robotics" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/arcadia-earth.png" alt="Arcadia Earth" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/level-up.webp" alt="Level Up VR Toronto" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/juju-cafe.jpg" alt="Juju Cafe &amp; Board Games" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/hopeless-romantic-bookshop.webp" alt="Hopeless Romantic Books" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/laser-combat.webp" alt="Laser Combat" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/Den-Three-Sixty-Arcade.png" alt="Den Three Sixty Arcade" /></div>
+            <div class="svc-sponsor-card"><img loading="lazy" src="../assets/Archer’s-Arena.jpg" alt="Archer&rsquo;s Arena" /></div>
           </div>
         </div>
 
         <div class="project-page-divider"></div>
 
-        <div class="tl-section">
-          <p class="tl-label">Reach &amp; Impact</p>
-          <div class="svc-stat-row">
-            <div class="svc-stat">
-              <span class="svc-stat-num">500+</span>
-              <span class="svc-stat-label">Students across Canada</span>
-            </div>
-            <div class="svc-stat">
-              <span class="svc-stat-num">150+</span>
-              <span class="svc-stat-label">Volunteers</span>
-            </div>
-            <div class="svc-stat">
-              <span class="svc-stat-num">42,000</span>
-              <span class="svc-stat-label">Online community</span>
-            </div>
-            <div class="svc-stat">
-              <span class="svc-stat-num">8</span>
-              <span class="svc-stat-label">Sponsors secured in 11 days</span>
-            </div>
-          </div>
+        <div class="yup-impact">
+          <h2 class="yup-impact-title">Reach &amp; Impact</h2>
+          <dl class="yup-impact-grid">
+            <div class="yup-impact-stat"><dt>students across Canada</dt><dd>500+</dd></div>
+            <div class="yup-impact-stat"><dt>volunteers</dt><dd>150+</dd></div>
+            <div class="yup-impact-stat"><dt>online community</dt><dd>42,000</dd></div>
+            <div class="yup-impact-stat"><dt>sponsors secured in 11 days</dt><dd>8</dd></div>
+            <div class="yup-impact-stat"><dt>children&rsquo;s books donated</dt><dd>200+</dd></div>
+          </dl>
         </div>
 
       </div>
@@ -131,13 +153,13 @@
 
     <footer class="footer" id="contact">
       <div class="footer-left">
-        <h2 class="footer-cta">Get in touch</h2>
+        <h2 class="footer-cta"><a href="mailto:ivyokp@gmail.com">Get in touch</a></h2>
       </div>
       <div class="footer-contacts">
-        <a href="mailto:ivyokp@gmail.com" class="footer-contact-link">EMAIL &#x2197;&#xFE0E;</a>
-        <a href="https://www.linkedin.com/in/ivana-okpakovwodo/" target="_blank" class="footer-contact-link">LINKEDIN &#x2197;&#xFE0E;</a>
-        <a href="https://substack.com/@ivanaokpakovwodo" target="_blank" class="footer-contact-link">SUBSTACK &#x2197;&#xFE0E;</a>
-        <a href="https://medium.com/@ivyokp" target="_blank" class="footer-contact-link">MEDIUM &#x2197;&#xFE0E;</a>
+        <a href="mailto:ivyokp@gmail.com" class="footer-contact-link">EMAIL</a>
+        <a href="https://www.linkedin.com/in/ivana-okpakovwodo/" target="_blank" class="footer-contact-link">LINKEDIN</a>
+        <a href="https://substack.com/@ivanaokpakovwodo" target="_blank" class="footer-contact-link">SUBSTACK</a>
+        <a href="https://medium.com/@ivyokp" target="_blank" class="footer-contact-link">MEDIUM</a>
       </div>
       <div class="footer-badge">
         <img src="../assets/initial.png" alt="I" class="footer-initial" />
@@ -149,10 +171,13 @@
     <button class="mobile-nav-close" id="mobile-nav-close">&#x2715;</button>
     <nav class="mobile-nav-links">
       <a href="../index.html#about" class="mobile-nav-link"><span class="mobile-nav-num">01</span>ABOUT</a>
-      <a href="../index.html#right-now" class="mobile-nav-link"><span class="mobile-nav-num">02</span>RIGHT NOW</a>
-      <a href="../index.html#work" class="mobile-nav-link"><span class="mobile-nav-num">03</span>WORK</a>
-      <a href="../index.html#writing" class="mobile-nav-link"><span class="mobile-nav-num">04</span>WRITING</a>
-      <a href="../index.html#notes" class="mobile-nav-link"><span class="mobile-nav-num">05</span>NOTES</a>
+      <a href="../index.html#season" class="mobile-nav-link"><span class="mobile-nav-num">02</span>IN THIS SEASON</a>
+      <a href="../index.html#work" class="mobile-nav-link"><span class="mobile-nav-num">03</span>SELECTED WORK</a>
+      <a href="../index.html#service" class="mobile-nav-link"><span class="mobile-nav-num">04</span>IN SERVICE</a>
+      <a href="../index.html#stfx" class="mobile-nav-link"><span class="mobile-nav-num">05</span>AT STFX</a>
+      <a href="../index.html#community" class="mobile-nav-link"><span class="mobile-nav-num">06</span>IN COMMUNITY</a>
+      <a href="../index.html#writing" class="mobile-nav-link"><span class="mobile-nav-num">07</span>WRITING</a>
+      <a href="mailto:ivyokp@gmail.com" class="mobile-nav-email">GET IN TOUCH</a>
     </nav>
   </div>
   <script src="../js/mobile-nav.js"></script>
