@@ -9,9 +9,11 @@
 
 **Changed**
 - Homepage reorganized into About, In This Season, Selected Work, In Service, At STFX, In Community, and Writing
-- YUP page rewritten
-- New homepage photo, reframed at every screen size
-- New cover images for UNSPUN, BioVerify and ReCircle
+- YUP page rewritten, with a redesigned Reach & Impact section
+- Homepage photo reframed at every screen size
+- Solid color covers for UNSPUN, BioVerify and ReCircle
+- CCYF marked as completed
+- Original "Ivana" signature restored at the top of every page
 - "Get in touch" now opens an email to Ivana
 - Smaller image files for faster loading
 - No more italics anywhere on the site

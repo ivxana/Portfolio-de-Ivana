@@ -28,6 +28,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
+  font-variant-numeric: lining-nums; /* keep numbers level in Playfair */
   font-family: var(--font-body);
   background: var(--cream);
   color: var(--black);
@@ -114,12 +115,10 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
   z-index: 90;
 }
 
-.logo-name {
-  font-family: 'Allison', cursive;
-  font-size: 46px;
-  line-height: 60px;
-  color: var(--purple);
-  white-space: nowrap;
+.logo-sig {
+  height: 50px;
+  width: auto;
+  margin: 5px 0;
   display: block;
 }
 
@@ -2235,6 +2234,11 @@ section[id] { scroll-margin-top: 60px; }
   margin-bottom: 6px;
 }
 .tinkering-header .secondary-projects-sub { font-size: 13px; color: rgba(28,2,82,0.65); }
+.solid-cover { display: flex; align-items: center; justify-content: center; padding: 20px; }
+.solid-cover-title { font-family: var(--font-body); font-size: clamp(32px, 3.6vw, 52px); font-weight: 700; line-height: 1; letter-spacing: -0.01em; }
+.solid-cover-unspun { background: #0a2fa0; color: #fff; }
+.solid-cover-bioverify { background: #7cc49a; color: #000; }
+.solid-cover-recircle { background: #1f5740; color: #fff; }
 
 /* In Service causes */
 .cause-title {
@@ -2345,7 +2349,7 @@ a.writing-read-link::after { content: ''; position: absolute; inset: 0; }
 
   /* ---- Topbar ---- */
   .topbar { padding: 14px 20px; }
-  .logo-name { font-size: 36px; line-height: 44px; }
+  .logo-sig { height: 40px; margin: 2px 0; }
   .hamburger-btn { display: flex; }
   .topbar .connect-link { display: none; }
 
