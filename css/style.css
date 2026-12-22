@@ -2244,7 +2244,7 @@ section[id] { scroll-margin-top: 60px; }
 .solid-cover { display: flex; align-items: center; justify-content: center; padding: 20px; }
 .solid-cover-title { font-family: var(--font-display); font-size: clamp(28px, 2.7vw, 38px); font-weight: 700; line-height: 1.1; color: #000; }
 .solid-cover-unspun { background: #cfdcf8; }
-.solid-cover-bioverify { background: #cdeedd; }
+.solid-cover-bioverify { background: #fbeeb0; }
 .solid-cover-recircle { background: #dfe9c8; }
 #tinkering { scroll-margin-top: 90px; }
 
