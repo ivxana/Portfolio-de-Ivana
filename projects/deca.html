@@ -20,6 +20,23 @@
     .comp-header-meta { }
     .comp-title { font-family: var(--font-display); font-size: clamp(22px, 3vw, 32px); font-weight: 700; color: var(--purple); margin: 0 0 4px; line-height: 1.2; }
     .comp-subtitle { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: rgba(28,2,82,0.45); text-transform: uppercase; }
+    .deca-timeline { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 20px; padding: 0; }
+    .deca-step { position: relative; padding: 32px 20px 0 0; }
+    .deca-step::before { content: ""; position: absolute; top: 7px; left: 0; right: 0; height: 2px; background: rgba(28,2,82,0.18); }
+    .deca-step:last-child::before { display: none; }
+    .deca-step::after { content: ""; position: absolute; top: 0; left: 0; width: 16px; height: 16px; border-radius: 50%; background: var(--cream); border: 2px solid var(--purple); }
+    .deca-step:last-child::after { background: var(--purple); }
+    .deca-step-when { font-size: 13px; font-weight: 500; color: rgba(28,2,82,0.7); margin-bottom: 4px; }
+    .deca-step-what { font-family: var(--font-display); font-size: 21px; font-weight: 700; line-height: 1.2; color: var(--purple); margin-bottom: 6px; }
+    .deca-step-more { font-size: 14px; line-height: 1.55; color: var(--gray-text); }
+    @media (max-width: 760px) {
+      .deca-timeline { grid-template-columns: minmax(0, 1fr); }
+      .deca-step { padding: 0 0 28px 34px; }
+      .deca-step:last-child { padding-bottom: 0; }
+      .deca-step::before { top: 4px; bottom: -4px; left: 7px; right: auto; width: 2px; height: auto; }
+      .deca-step::after { top: 2px; }
+      .deca-step-more { font-size: 16px; }
+    }
   </style>
   <link rel="stylesheet" href="../css/mobile.css?v=14" />
 </head>
@@ -53,8 +70,36 @@
           <img src="../assets/deca.jpeg" class="comp-logo-lg" alt="DECA" />
           <div class="comp-header-meta">
             <h1 class="comp-title">DECA</h1>
-            <p class="comp-subtitle">VP of Business Administration &amp; Principles &nbsp;&middot;&nbsp; Fall 2025 - Present</p>
+            <p class="comp-subtitle">VP of Business Administration &amp; Principles since Fall 2026 &nbsp;&middot;&nbsp; Member since Fall 2025</p>
           </div>
+        </div>
+
+        <div class="project-page-divider"></div>
+
+        <div class="tks-section">
+          <p class="tks-label">My Timeline</p>
+          <ol class="deca-timeline">
+            <li class="deca-step">
+              <p class="deca-step-when">Fall 2025</p>
+              <h3 class="deca-step-what">Joined DECA</h3>
+              <p class="deca-step-more">New to Canada and competing for the first time.</p>
+            </li>
+            <li class="deca-step">
+              <p class="deca-step-when">2025-26 season</p>
+              <h3 class="deca-step-what">Regionals</h3>
+              <p class="deca-step-more">Top 10 in PBM and Top 10 on the cluster exam.</p>
+            </li>
+            <li class="deca-step">
+              <p class="deca-step-when">February 2026</p>
+              <h3 class="deca-step-what">Provincials</h3>
+              <p class="deca-step-more">Top 15 on the cluster exam and Top 20 in role play.</p>
+            </li>
+            <li class="deca-step">
+              <p class="deca-step-when">Fall 2026</p>
+              <h3 class="deca-step-what">Became VP</h3>
+              <p class="deca-step-more">VP of Business Administration &amp; Principles for my chapter.</p>
+            </li>
+          </ol>
         </div>
 
         <div class="project-page-divider"></div>
